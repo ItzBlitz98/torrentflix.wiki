@@ -1,3 +1,3 @@
 Welcome to the torrentflix wiki!
 
-[Configuration]()
+[Configuration](https://github.com/ItzBlitz98/torrentflix/wiki/Configuration)
